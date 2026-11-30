@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="525" viewBox="0 0 1080 525" role="img" aria-labelledby="title desc">
 <title id="title">Contribution City</title>
-<desc id="desc">2,784 contributions across 155 active days. Busiest day: 327.</desc>
+<desc id="desc">2,846 contributions across 155 active days. Busiest day: 327.</desc>
 <defs>
 <linearGradient id="panel" x2=".85" y2="1">
   <stop stop-color="#51281b"/><stop offset=".55" stop-color="#361e17"/><stop offset="1" stop-color="#492e26"/>
@@ -17,7 +17,7 @@
 <rect x="2" y="2" width="1076" height="521" rx="25" fill="url(#glow)" stroke="none" stroke-width="1.5"/>
 
 <text x="43" y="63" fill="#ffb388" font-size="19" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">CONTRIBUTION CITY</text>
-<text x="40" y="119" fill="#fff1e7" font-size="54" font-weight="800" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">2,784</text>
+<text x="40" y="119" fill="#fff1e7" font-size="54" font-weight="800" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">2,846</text>
 <text x="43" y="152" fill="#ffb388" font-size="18" font-weight="700" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">contributions in the last year</text>
 <text x="43" y="192" fill="#fff1e7" font-size="18" font-weight="500" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">155 active days</text>
 <text x="43" y="220" fill="#fff1e7" font-size="18" font-weight="500" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">Busiest day: 327</text>
@@ -1088,9 +1088,9 @@
 <polygon points="982.00,356.38 993.70,362.68 993.70,441.75 982.00,435.45" fill="#683327"/>
 <polygon points="993.70,362.68 1005.40,356.38 1005.40,435.45 993.70,441.75" fill="#873e2c"/>
 <polygon points="993.70,350.08 1005.40,356.38 993.70,362.68 982.00,356.38" fill="#bb583c"/>
-<polygon points="1006.60,382.01 1018.30,388.31 1018.30,441.75 1006.60,435.45" fill="#512a22"/>
-<polygon points="1018.30,388.31 1030.00,382.01 1030.00,435.45 1018.30,441.75" fill="#683427"/>
-<polygon points="1018.30,375.71 1030.00,382.01 1018.30,388.31 1006.60,382.01" fill="#8f4734"/>
+<polygon points="1006.60,349.88 1018.30,356.18 1018.30,441.75 1006.60,435.45" fill="#683327"/>
+<polygon points="1018.30,356.18 1030.00,349.88 1030.00,435.45 1018.30,441.75" fill="#873e2c"/>
+<polygon points="1018.30,343.58 1030.00,349.88 1018.30,356.18 1006.60,349.88" fill="#bb583c"/>
 <polygon points="895.90,402.18 907.60,408.48 907.60,448.40 895.90,442.10" fill="#512a22"/>
 <polygon points="907.60,408.48 919.30,402.18 919.30,442.10 907.60,448.40" fill="#683427"/>
 <polygon points="907.60,395.88 919.30,402.18 907.60,408.48 895.90,402.18" fill="#8f4734"/>
