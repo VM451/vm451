@@ -1,0 +1,11 @@
+{
+  "platform": "macos",
+  "channel": "testflight",
+  "latestVersion": "1.0.0",
+  "latestBuild": 7,
+  "minimumSupportedVersion": "1.0.0",
+  "minimumSupportedBuild": 7,
+  "forceUpdate": true,
+  "updateURL": "https://testflight.apple.com/join/9kZjdP6m",
+  "message": "Update Cecil in TestFlight to continue testing."
+}
