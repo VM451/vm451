@@ -4,7 +4,7 @@
 
 ## The city I built this year
 
-[![Contribution City: 2,911 contributions, 156 active days, busiest day 327.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 3,053 contributions, 156 active days, busiest day 327.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
@@ -12,13 +12,13 @@
 
 ## Population
 
-![Profile Signal: 1 stars, 2,911 contributions, 6 public repos, 8 followers.](./profile/population.svg)
+![Profile Signal: 1 stars, 3,053 contributions, 7 public repos, 8 followers.](./profile/population.svg)
 
 ## Landmarks
 
 ![Project cards with languages, stars, and update dates](./profile/landmarks.svg)
 
-[**ArchonKit**](https://github.com/VM451/ArchonKit) · [**TypstKit**](https://github.com/VM451/TypstKit) · [**SwiftPort**](https://github.com/VM451/SwiftPort) · [**BrightCraft-Legal**](https://github.com/VM451/BrightCraft-Legal)
+[**Siri-AI**](https://github.com/VM451/Siri-AI) · [**ArchonKit**](https://github.com/VM451/ArchonKit) · [**TypstKit**](https://github.com/VM451/TypstKit) · [**SwiftPort**](https://github.com/VM451/SwiftPort)
 
 ## Visit
 
