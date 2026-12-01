@@ -1,7 +1,7 @@
 # Privacy Policy — Cecil
 
 **Effective Date:** November 28, 2026  
-**Contact:** support@softtype.app
+**Contact:** https://github.com/VM451/vm451/issues
 
 ## 1. Local-First Data Ownership
 
