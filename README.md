@@ -4,21 +4,21 @@
 
 ## The city I built this year
 
-[![Contribution City: 3,053 contributions, 156 active days, busiest day 327.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 3,098 contributions, 157 active days, busiest day 327.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
-<p align="center"><sub>2025-11-30 to 2026-12-01 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
+<p align="center"><sub>2025-11-30 to 2026-12-02 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
 
 ## Population
 
-![Profile Signal: 1 stars, 3,053 contributions, 7 public repos, 8 followers.](./profile/population.svg)
+![Profile Signal: 1 stars, 3,098 contributions, 8 public repos, 7 followers.](./profile/population.svg)
 
 ## Landmarks
 
 ![Project cards with languages, stars, and update dates](./profile/landmarks.svg)
 
-[**Siri-AI**](https://github.com/VM451/Siri-AI) · [**ArchonKit**](https://github.com/VM451/ArchonKit) · [**TypstKit**](https://github.com/VM451/TypstKit) · [**SwiftPort**](https://github.com/VM451/SwiftPort)
+[**Typlark**](https://github.com/VM451/Typlark) · [**ArchonKit**](https://github.com/VM451/ArchonKit) · [**Siri-AI**](https://github.com/VM451/Siri-AI) · [**TypstKit**](https://github.com/VM451/TypstKit)
 
 ## Visit
 
