@@ -56,14 +56,14 @@ def header(d):
         label(207, 170, 'Software Engineer in Apple Plateform', 25, ACCENT, 700),
         label(207, 198, bio, 17, DIM),
     ]
-    for i, (language, path) in enumerate(LANGUAGE_ICONS.items()):
+    for i, (language, icon) in enumerate(LANGUAGE_ICONS.items()):
         x = 58 + 160*i
         swift = language == 'Swift'
         fill, stroke = ('#623020', '#f05138') if swift else ('#3a251e', EDGE)
         elements += [
             box(x, 217, 143, 36, 18, fill, stroke),
-            f'<svg x="{x+13}" y="225" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">'
-            f'<path d="{path}" fill="{TEXT if swift else ACCENT}"/></svg>',
+            f'<svg x="{x+13}" y="225" width="20" height="20" viewBox="{icon["view_box"]}" aria-hidden="true">'
+            f'{icon["mark"]}</svg>',
             label(x+41, 241, language, 17, weight=700),
         ]
     return panel(300, f'{username} on GitHub', f'Software Engineer in Apple Plateform. {bio} Languages: Swift, Rust, Python, TypeScript.', elements)
