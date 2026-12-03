@@ -1,5 +1,8 @@
 import unittest
+import xml.etree.ElementTree as ET
 
+from language_icons import LANGUAGE_ICONS
+from profile_cards import header
 from refresh_profile import landmark_repos
 
 
@@ -50,6 +53,39 @@ class LandmarkReposTest(unittest.TestCase):
             [repo["name"] for repo in landmark_repos(repos)],
             ["FractionalSecond", "WholeSecond"],
         )
+
+
+class LanguageIconsTest(unittest.TestCase):
+    def test_official_marks_are_full_color_valid_svg(self):
+        self.assertEqual(list(LANGUAGE_ICONS), ["Swift", "Rust", "Python", "TypeScript"])
+        required_colors = {
+            "Swift": ("#f05138", "#fff"),
+            "Rust": ("#ffffff",),
+            "Python": ("#5a9fd4", "#306998", "#ffd43b", "#ffe873"),
+            "TypeScript": ("#3178c6", "#fff"),
+        }
+        for language, icon in LANGUAGE_ICONS.items():
+            with self.subTest(language=language):
+                ET.fromstring(
+                    f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{icon["view_box"]}">{icon["mark"]}</svg>'
+                )
+                mark = icon["mark"].lower()
+                for color in required_colors[language]:
+                    self.assertIn(color, mark)
+
+    def test_header_embeds_original_marks_instead_of_monochrome_glyphs(self):
+        svg = header({
+            "login": "VM451",
+            "bio": "ship features, not lines",
+            "avatar": "data:image/png;base64,",
+        })
+
+        ET.fromstring(svg)
+        self.assertNotIn('viewBox="0 0 24 24"', svg)
+        self.assertIn('viewBox="-252 343.9 106.1 106.1"', svg)
+        self.assertIn('viewBox="0 0 28.752014 28.767818"', svg)
+        self.assertIn('viewBox="0 0 111.161354 112.389003"', svg)
+        self.assertIn('viewBox="0 0 128 128"', svg)
 
 
 if __name__ == "__main__":
