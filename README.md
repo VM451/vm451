@@ -4,7 +4,7 @@
 
 ## The city I built this year
 
-[![Contribution City: 3,196 contributions, 160 active days, busiest day 286.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 3,525 contributions, 161 active days, busiest day 288.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
@@ -12,7 +12,7 @@
 
 ## Population
 
-![Profile Signal: 2 stars, 3,196 contributions, 11 public repos, 7 followers.](./profile/population.svg)
+![Profile Signal: 2 stars, 3,525 contributions, 11 public repos, 7 followers.](./profile/population.svg)
 
 ## Landmarks
 
