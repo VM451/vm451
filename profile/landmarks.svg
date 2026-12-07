@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="557" viewBox="0 0 1080 557" role="img" aria-labelledby="title desc">
 <title id="title">Landmarks</title>
-<desc id="desc">marketing-council, software-engineer-council, beautify-icon-svg, beautify-web-landingpage</desc>
+<desc id="desc">brand-council, marketing-council, software-engineer-council, beautify-web-landingpage</desc>
 <defs>
 <linearGradient id="panel" x2=".85" y2="1">
   <stop stop-color="#51281b"/><stop offset=".55" stop-color="#361e17"/><stop offset="1" stop-color="#492e26"/>
@@ -23,24 +23,24 @@
 <rect x="36" y="91" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="37" y="130" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="509" cy="112" r="5" fill="#f48a56"/>
-<text x="55" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">marketing-council</text>
-<text x="57" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">marketing-council</text>
+<text x="55" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">brand-council</text>
+<text x="57" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">brand-council</text>
 <text x="58" y="194" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">No description provided.</text>
 <text x="57" y="282" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">0 stars  /  updated Dec 07, 2026</text>
 <rect x="551" y="91" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="552" y="130" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="1024" cy="112" r="5" fill="#f48a56"/>
-<text x="570" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">software-engineer-council</text>
-<text x="572" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">software-engineer-council</text>
+<text x="570" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">marketing-council</text>
+<text x="572" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">marketing-council</text>
 <text x="573" y="194" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">No description provided.</text>
 <text x="572" y="282" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">1 stars  /  updated Dec 07, 2026</text>
 <rect x="36" y="317" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="37" y="356" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="509" cy="338" r="5" fill="#f48a56"/>
-<text x="55" y="343" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">beautify-icon-svg</text>
-<text x="57" y="391" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">beautify-icon-svg</text>
+<text x="55" y="343" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">software-engineer-council</text>
+<text x="57" y="391" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">software-engineer-council</text>
 <text x="58" y="420" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">No description provided.</text>
-<text x="57" y="508" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">0 stars  /  updated Dec 06, 2026</text>
+<text x="57" y="508" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">1 stars  /  updated Dec 07, 2026</text>
 <rect x="551" y="317" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="552" y="356" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="1024" cy="338" r="5" fill="#f48a56"/>

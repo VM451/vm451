@@ -4,7 +4,7 @@
 
 ## The city I built this year
 
-[![Contribution City: 3,648 contributions, 162 active days, busiest day 288.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 3,644 contributions, 162 active days, busiest day 288.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
@@ -12,13 +12,13 @@
 
 ## Population
 
-![Profile Signal: 3 stars, 3,648 contributions, 14 public repos, 7 followers.](./profile/population.svg)
+![Profile Signal: 4 stars, 3,644 contributions, 14 public repos, 7 followers.](./profile/population.svg)
 
 ## Landmarks
 
 ![Project cards with languages, stars, and update dates](./profile/landmarks.svg)
 
-[**marketing-council**](https://github.com/VM451/marketing-council) · [**software-engineer-council**](https://github.com/VM451/software-engineer-council) · [**beautify-icon-svg**](https://github.com/VM451/beautify-icon-svg) · [**beautify-web-landingpage**](https://github.com/VM451/beautify-web-landingpage)
+[**brand-council**](https://github.com/VM451/brand-council) · [**marketing-council**](https://github.com/VM451/marketing-council) · [**software-engineer-council**](https://github.com/VM451/software-engineer-council) · [**beautify-web-landingpage**](https://github.com/VM451/beautify-web-landingpage)
 
 ## Visit
 
