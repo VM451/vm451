@@ -8,11 +8,11 @@
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
-<p align="center"><sub>2025-12-07 to 2026-12-07 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
+<p align="center"><sub>2025-12-07 to 2026-12-08 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
 
 ## Population
 
-![Profile Signal: 4 stars, 3,644 contributions, 14 public repos, 7 followers.](./profile/population.svg)
+![Profile Signal: 4 stars, 3,644 contributions, 14 public repos, 8 followers.](./profile/population.svg)
 
 ## Landmarks
 
