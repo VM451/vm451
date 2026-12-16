@@ -4,21 +4,21 @@
 
 ## The city I built this year
 
-[![Contribution City: 3,964 contributions, 165 active days, busiest day 288.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 3,979 contributions, 166 active days, busiest day 288.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
-<p align="center"><sub>2025-12-14 to 2026-12-15 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
+<p align="center"><sub>2025-12-14 to 2026-12-16 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
 
 ## Population
 
-![Profile Signal: 2 stars, 3,964 contributions, 12 public repos, 8 followers.](./profile/population.svg)
+![Profile Signal: 2 stars, 3,979 contributions, 13 public repos, 8 followers.](./profile/population.svg)
 
 ## Landmarks
 
 ![Project cards with languages, stars, and update dates](./profile/landmarks.svg)
 
-[**general-councils**](https://github.com/VM451/general-councils) · [**beautify-web-landingpage**](https://github.com/VM451/beautify-web-landingpage) · [**TypstKit**](https://github.com/VM451/TypstKit) · [**Sightloom**](https://github.com/VM451/Sightloom)
+[**Typlark**](https://github.com/VM451/Typlark) · [**cecil-legal**](https://github.com/VM451/cecil-legal) · [**general-councils**](https://github.com/VM451/general-councils) · [**beautify-web-landingpage**](https://github.com/VM451/beautify-web-landingpage)
 
 ## Visit
 
