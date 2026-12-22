@@ -4,15 +4,15 @@
 
 ## The city I built this year
 
-[![Contribution City: 4,725 contributions, 169 active days, busiest day 365.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 4,735 contributions, 170 active days, busiest day 365.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
-<p align="center"><sub>2025-12-21 to 2026-12-21 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
+<p align="center"><sub>2025-12-21 to 2026-12-22 · <a href="https://github.com/VM451#contributions">GitHub contribution calendar</a></sub></p>
 
 ## Population
 
-![Profile Signal: 2 stars, 4,725 contributions, 13 public repos, 8 followers.](./profile/population.svg)
+![Profile Signal: 2 stars, 4,735 contributions, 13 public repos, 8 followers.](./profile/population.svg)
 
 ## Landmarks
 
