@@ -12,7 +12,7 @@
 
 ## Population
 
-![Profile Signal: 2 stars, 4,735 contributions, 13 public repos, 8 followers.](./profile/population.svg)
+![Profile Signal: 2 stars, 4,735 contributions, 13 public repos, 7 followers.](./profile/population.svg)
 
 ## Landmarks
 
