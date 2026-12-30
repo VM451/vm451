@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="557" viewBox="0 0 1080 557" role="img" aria-labelledby="title desc">
 <title id="title">Landmarks</title>
-<desc id="desc">ArchonKit, Typlark, cecil-legal, general-councils</desc>
+<desc id="desc">serum, ArchonKit, Typlark, cecil-legal</desc>
 <defs>
 <linearGradient id="panel" x2=".85" y2="1">
   <stop stop-color="#51281b"/><stop offset=".55" stop-color="#361e17"/><stop offset="1" stop-color="#492e26"/>
@@ -23,41 +23,55 @@
 <rect x="36" y="91" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="37" y="130" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="509" cy="112" r="5" fill="#f48a56"/>
-<text x="55" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">ArchonKit</text>
-<text x="57" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">ArchonKit</text>
-<text x="58" y="194" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Local-first Swift SDK for building</text>
-<text x="58" y="215" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">private, offline-capable AI apps…</text>
-<rect x="57" y="237" width="67" height="23" rx="12" fill="#4c2d22" stroke="#a9553d" stroke-width="1.5"/>
-<text x="70" y="253" fill="#ffb388" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Swift</text>
-<circle cx="474" cy="204" r="32" fill="none" stroke="#f05138" stroke-width="9" pathLength="100" stroke-dasharray="99.8256 0.1744" stroke-dashoffset="0.0000" transform="rotate(-90 474 204)"/>
-<circle cx="474" cy="204" r="32" fill="none" stroke="#ffb86b" stroke-width="9" pathLength="100" stroke-dasharray="0.1744 99.8256" stroke-dashoffset="-99.8256" transform="rotate(-90 474 204)"/>
-<text x="474" y="209" fill="#fff1e7" font-size="16" font-weight="700" font-family="Avenir Next, system-ui, sans-serif" text-anchor="middle">100%</text>
-<text x="57" y="282" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">1 stars  /  updated Dec 20, 2026</text>
+<text x="55" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">serum</text>
+<text x="57" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">serum</text>
+<text x="58" y="194" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Native cross-platform UI framework</text>
+<text x="58" y="215" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">for Blood. Real OS controls on…</text>
+<rect x="57" y="237" width="64" height="23" rx="12" fill="#4c2d22" stroke="#a9553d" stroke-width="1.5"/>
+<text x="70" y="253" fill="#ffb388" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">C++</text>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="36.2053 63.7947" stroke-dashoffset="0.0000" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#f05138" stroke-width="9" pathLength="100" stroke-dasharray="28.7747 71.2253" stroke-dashoffset="-36.2053" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#ffe1bd" stroke-width="9" pathLength="100" stroke-dasharray="15.9295 84.0705" stroke-dashoffset="-64.9799" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="13.7315 86.2685" stroke-dashoffset="-80.9094" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#ffb86b" stroke-width="9" pathLength="100" stroke-dasharray="2.3861 97.6139" stroke-dashoffset="-94.6409" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="1.3719 98.6281" stroke-dashoffset="-97.0269" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="0.7416 99.2584" stroke-dashoffset="-98.3989" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="0.4660 99.5340" stroke-dashoffset="-99.1405" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="0.2826 99.7174" stroke-dashoffset="-99.6065" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="0.1069 99.8931" stroke-dashoffset="-99.8891" transform="rotate(-90 474 204)"/>
+<circle cx="474" cy="204" r="32" fill="none" stroke="#977267" stroke-width="9" pathLength="100" stroke-dasharray="0.0040 99.9960" stroke-dashoffset="-99.9960" transform="rotate(-90 474 204)"/>
+<text x="474" y="209" fill="#fff1e7" font-size="16" font-weight="700" font-family="Avenir Next, system-ui, sans-serif" text-anchor="middle">36%</text>
+<text x="57" y="282" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">0 stars  /  updated Dec 30, 2026</text>
 <rect x="551" y="91" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="552" y="130" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="1024" cy="112" r="5" fill="#f48a56"/>
-<text x="570" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Typlark</text>
-<text x="572" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">Typlark</text>
-<text x="573" y="194" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">No description provided.</text>
-<rect x="572" y="237" width="64" height="23" rx="12" fill="#4c2d22" stroke="#a9553d" stroke-width="1.5"/>
-<text x="585" y="253" fill="#ffb388" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Rust</text>
-<circle cx="989" cy="204" r="32" fill="none" stroke="#cf9477" stroke-width="9" pathLength="100" stroke-dasharray="90.6239 9.3761" stroke-dashoffset="0.0000" transform="rotate(-90 989 204)"/>
-<circle cx="989" cy="204" r="32" fill="none" stroke="#ffb86b" stroke-width="9" pathLength="100" stroke-dasharray="9.3761 90.6239" stroke-dashoffset="-90.6239" transform="rotate(-90 989 204)"/>
-<text x="989" y="209" fill="#fff1e7" font-size="16" font-weight="700" font-family="Avenir Next, system-ui, sans-serif" text-anchor="middle">91%</text>
-<text x="572" y="282" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">1 stars  /  updated Dec 15, 2026</text>
+<text x="570" y="117" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">ArchonKit</text>
+<text x="572" y="165" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">ArchonKit</text>
+<text x="573" y="194" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Local-first Swift SDK for building</text>
+<text x="573" y="215" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">private, offline-capable AI apps…</text>
+<rect x="572" y="237" width="67" height="23" rx="12" fill="#4c2d22" stroke="#a9553d" stroke-width="1.5"/>
+<text x="585" y="253" fill="#ffb388" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Swift</text>
+<circle cx="989" cy="204" r="32" fill="none" stroke="#f05138" stroke-width="9" pathLength="100" stroke-dasharray="99.8256 0.1744" stroke-dashoffset="0.0000" transform="rotate(-90 989 204)"/>
+<circle cx="989" cy="204" r="32" fill="none" stroke="#ffb86b" stroke-width="9" pathLength="100" stroke-dasharray="0.1744 99.8256" stroke-dashoffset="-99.8256" transform="rotate(-90 989 204)"/>
+<text x="989" y="209" fill="#fff1e7" font-size="16" font-weight="700" font-family="Avenir Next, system-ui, sans-serif" text-anchor="middle">100%</text>
+<text x="572" y="282" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">1 stars  /  updated Dec 20, 2026</text>
 <rect x="36" y="317" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="37" y="356" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="509" cy="338" r="5" fill="#f48a56"/>
-<text x="55" y="343" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">cecil-legal</text>
-<text x="57" y="391" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">cecil-legal</text>
+<text x="55" y="343" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Typlark</text>
+<text x="57" y="391" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">Typlark</text>
 <text x="58" y="420" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">No description provided.</text>
-<text x="57" y="508" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">0 stars  /  updated Dec 15, 2026</text>
+<rect x="57" y="463" width="64" height="23" rx="12" fill="#4c2d22" stroke="#a9553d" stroke-width="1.5"/>
+<text x="70" y="479" fill="#ffb388" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Rust</text>
+<circle cx="474" cy="430" r="32" fill="none" stroke="#cf9477" stroke-width="9" pathLength="100" stroke-dasharray="90.6239 9.3761" stroke-dashoffset="0.0000" transform="rotate(-90 474 430)"/>
+<circle cx="474" cy="430" r="32" fill="none" stroke="#ffb86b" stroke-width="9" pathLength="100" stroke-dasharray="9.3761 90.6239" stroke-dashoffset="-90.6239" transform="rotate(-90 474 430)"/>
+<text x="474" y="435" fill="#fff1e7" font-size="16" font-weight="700" font-family="Avenir Next, system-ui, sans-serif" text-anchor="middle">91%</text>
+<text x="57" y="508" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">1 stars  /  updated Dec 15, 2026</text>
 <rect x="551" y="317" width="493" height="207" rx="18" fill="#301f19" stroke="#a9553d" stroke-width="1.5"/>
 <rect x="552" y="356" width="491" height="1" rx="0" fill="#a9553d" stroke="none" stroke-width="1.5"/>
 <circle cx="1024" cy="338" r="5" fill="#f48a56"/>
-<text x="570" y="343" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">general-councils</text>
-<text x="572" y="391" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">general-councils</text>
-<text x="573" y="420" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">Four simulated advisory boards for</text>
-<text x="573" y="441" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">any project: Product, Software…</text>
-<text x="572" y="508" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">0 stars  /  updated Dec 09, 2026</text>
+<text x="570" y="343" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">cecil-legal</text>
+<text x="572" y="391" fill="#fff1e7" font-size="24" font-weight="750" font-family="Avenir Next, system-ui, sans-serif" text-anchor="start">cecil-legal</text>
+<text x="573" y="420" fill="#ffb388" font-size="16" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">No description provided.</text>
+<text x="572" y="508" fill="#d0ab9c" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="start">0 stars  /  updated Dec 15, 2026</text>
 </svg>
