@@ -4,7 +4,7 @@
 
 ## The city I built this year
 
-[![Contribution City: 5,260 contributions, 178 active days, busiest day 365.](./profile/city.svg)](https://github.com/VM451#contributions)
+[![Contribution City: 5,265 contributions, 178 active days, busiest day 365.](./profile/city.svg)](https://github.com/VM451#contributions)
 
 <p align="center">Every tile is a day; taller buildings mean more contributions.</p>
 
@@ -12,13 +12,13 @@
 
 ## Population
 
-![Profile Signal: 2 stars, 5,260 contributions, 14 public repos, 7 followers.](./profile/population.svg)
+![Profile Signal: 2 stars, 5,265 contributions, 14 public repos, 7 followers.](./profile/population.svg)
 
 ## Landmarks
 
 ![Project cards with languages, stars, and update dates](./profile/landmarks.svg)
 
-[**serum**](https://github.com/VM451/serum) · [**ArchonKit**](https://github.com/VM451/ArchonKit) · [**Typlark**](https://github.com/VM451/Typlark) · [**cecil-legal**](https://github.com/VM451/cecil-legal)
+[**ArchonKit**](https://github.com/VM451/ArchonKit) · [**serum**](https://github.com/VM451/serum) · [**Typlark**](https://github.com/VM451/Typlark) · [**cecil-legal**](https://github.com/VM451/cecil-legal)
 
 ## Visit
 
